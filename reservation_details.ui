@@ -72,30 +72,6 @@
        </item>
       </layout>
      </item>
-     <item>
-      <widget class="QPushButton" name="btn_boat_details">
-       <property name="minimumSize">
-        <size>
-         <width>71</width>
-         <height>51</height>
-        </size>
-       </property>
-       <property name="maximumSize">
-        <size>
-         <width>71</width>
-         <height>51</height>
-        </size>
-       </property>
-       <property name="font">
-        <font>
-         <pointsize>5</pointsize>
-        </font>
-       </property>
-       <property name="text">
-        <string>Szczegóły</string>
-       </property>
-      </widget>
-     </item>
     </layout>
    </item>
   </layout>

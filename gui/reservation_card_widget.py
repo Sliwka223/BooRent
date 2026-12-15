@@ -11,6 +11,8 @@ class ReservationCardWidget(QWidget):
 
         self.ui = Ui_Reservation_widget()
         self.ui.setupUi(self)
+        self.ui.horizontalLayout.setSpacing(12)
+        self.ui.horizontalLayout.addStretch()
 
         self.ui.picture_label.setFixedSize(120, 80)
         set_label_image(self.ui.picture_label, reservation.boat_picture, 120, 80)

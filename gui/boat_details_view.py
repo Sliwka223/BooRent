@@ -129,10 +129,10 @@ class BoatDetailsView(QWidget):
             self._db.add_reservation(self._user_id, self._boat.boat_id, formatted_selected_date)
         else:
             return
-        """ MIEJSCE NA BŁĄD KRYTYCZNY """
+        #MIEJSCE NA BLAD KRYTYCZNY
         self._mark_booked_dates(booked_dates)
 
-    def set_current_user(self, user_id):
+    def set_current_user(self, user_id: int):
         self._user_id = user_id
 
     def _mark_booked_dates(self, booked_dates):

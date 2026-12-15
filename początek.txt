@@ -1,0 +1,43 @@
+Cześć! Gratuluję podjęcia się tak ambitnego i praktycznego zadania. To świetny projekt na start, ponieważ dotyka wielu kluczowych koncepcji inżynierii oprogramowania: interfejsu użytkownika (GUI), operacji na bazach danych (CRUD), autoryzacji oraz logiki biznesowej (rezerwacje).
+
+Jako Twój mentor, nie napiszę tego projektu za Ciebie. Będziemy pracować jak w prawdziwym zespole deweloperskim – ja wyznaczam kierunek, robię code review i naprowadzam, gdy utkniesz, a Ty piszesz kod i uczysz się poprzez praktykę.
+
+Zbudujemy tę aplikację iteracyjnie. Oznacza to, że nie będziemy od razu pisać całego systemu. Zaczniemy od małych, działających elementów i będziemy je stopniowo rozbudowywać. Będziemy też trzymać się zasady oddzielenia interfejsu od logiki (np. wzorzec MVC - Model-View-Controller), co zapewni nam łatwość modyfikacji w przyszłości.
+
+Oto nasz plan gry i propozycje technologii na start:
+
+1. Wybór technologii (Stos)
+Baza danych: Najlepszym wyborem na początek będzie SQLite. Jest wbudowana w Pythona (biblioteka sqlite3), nie wymaga instalowania zewnętrznych serwerów bazy danych (jak MySQL czy PostgreSQL), a cała baza jest zapisywana w jednym pliku. W przyszłości kod można łatwo zmodyfikować, by połączyć się z większą bazą.
+
+GUI (Interfejs): Wbudowany w Pythona tkinter bywa przestarzały wizualnie. Aby uzyskać "ładne GUI", proponuję użyć biblioteki CustomTkinter (nakładka na tkintera, dająca nowoczesny, ciemny/jasny motyw) lub PyQt6 (bardzo potężne, standard w branży, ale ma nieco bardziej stromą krzywą uczenia). Na pierwszy projekt rekomenduję CustomTkinter.
+
+Zarządzanie czasem: Standardowa biblioteka datetime.
+
+2. Plan działania (Fazy projektu)
+Podzielimy nasz projekt na następujące etapy:
+
+Modelowanie Danych: Zaprojektowanie bazy danych (jakie tabele potrzebujemy i jak się ze sobą łączą).
+
+Logika Biznesowa (Backend): Napisanie klas i funkcji w Pythonie do obsługi bazy danych (dodawanie użytkowników, logowanie, sprawdzanie dostępności łódek). Zero GUI na tym etapie! Będziemy to testować w konsoli.
+
+Tworzenie GUI (Frontend): Budowa poszczególnych widoków (ekran logowania, lista łódek, kalendarz).
+
+Integracja: Połączenie naszej logiki z widokami GUI.
+
+Twój pierwszy krok: Modelowanie Danych
+Zanim napiszemy pierwszą linijkę kodu, musimy wiedzieć, jakie dane nasz program będzie przetwarzał. Baza danych to fundament. Jeśli zrobimy go źle, reszta kodu będzie "walczyć" z bazą.
+
+W naszym systemie widzę trzy główne byty (encje), o których wspominałeś:
+
+Użytkownik (zarówno klient, jak i przedsiębiorca)
+
+Łódka
+
+Rezerwacja
+
+Zadanie dla Ciebie na teraz:
+Zastanów się i wypisz, jakie dokładnie cechy (pola/kolumny) powinny mieć te trzy byty.
+
+Na przykład, Użytkownik musi mieć na pewno jakieś id (unikalny identyfikator) oraz login. Co jeszcze jest niezbędne do logowania i rozróżnienia, czy ktoś jest klientem, czy właścicielem łódek? Co musi opisywać Łódkę, żeby można było użyć filtrów w wyszukiwarce? Co musi zawierać Rezerwacja, by kalendarz wiedział, czy łódka jest wolna?
+
+Czekam na Twoją propozycję struktury tych trzech tabel! Gdy to ustalimy, przejdziemy do konfiguracji środowiska i pisania pierwszego kodu.

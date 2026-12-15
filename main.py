@@ -3,7 +3,6 @@ from gui.main_window import MainWindow
 import logging
 from models.user import User
 from models.boat import Boat
-from pathlib import Path
 from PyQt6.QtWidgets import QApplication
 import sys
 
