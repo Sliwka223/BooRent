@@ -1,0 +1,36 @@
+Nazwa aplikacji: BooRent
+
+biblioteki wewnętrzne:
+sqlite3
+logging
+
+biblioteki zewnętrzne:
+werkzeug - biblioteka do haszowania haseł (kryptografia)
+PyQt6 - biblioteka do tworzenia GUI
+pyside6
+
+formaty danych z bazy:
+- binarne
+
+
+Do modyfikowania CSS:
+PyQtDarkTheme: (Instalujesz przez pip install pyqtdarktheme). Zmienia aplikację w przepiękny, nowoczesny ciemny/jasny motyw przypominający system macOS/Windows 11.
+
+Qt-Material: (Instalujesz przez pip install qt-material). Upodabnia Twoją aplikację do stylu Google Material Design (jak na systemie Android).
+
+
+Ścieżka B: Narzędzia typu WYSIWYG (What You See Is What You Get)
+Pytasz o kreator okienek i... mam dla Ciebie niespodziankę. Twórcy Qt stworzyli oficjalny, potężny program do robienia dokładnie tego! Nazywa się Qt Designer.
+To aplikacja typu "przeciągnij i upuść" (drag & drop). Będziesz mógł w niej:
+
+Myszką przeciągać przyciski na ekran.
+
+Klikać na nie prawym przyciskiem i wybierać "Zmień styl (Change styleSheet)".
+
+Wybierać kolory z palety i widzieć zmiany na żywo!
+Niedługo nauczę Cię, jak go używać i jak jednym poleceniem przerobić wyklikane tam okienko na gotowy kod Pythona!
+
+Ścieżka C: Generatory CSS ze stron WWW
+Składnia QSS (Qt Style Sheets) jest w 95% identyczna ze standardowym CSS ze stron internetowych.
+Możesz wejść na dowolną stronę typu "CSS Button Generator" (np. css3buttongenerator.com), wyklikać sobie piękny przycisk z cieniami, skopiować wygenerowany kod CSS i wkleić go do swojego programu.
+Jedyna różnica: W CSS na stronach używasz tzw. klas (np. .moj-przycisk { ... }). W PyQt6 zamiast tego wpisujesz nazwę widżetu (np. QPushButton { ... }). Reszta (kolory, marginesy, zaokrąglenia) działa tak samo!

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Reservation_widget</class>
+ <widget class="QWidget" name="Reservation_widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>551</width>
+    <height>82</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QLabel" name="picture_label">
+       <property name="maximumSize">
+        <size>
+         <width>121</width>
+         <height>81</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>PictureLabel</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QLabel" name="boat_name_lbl">
+         <property name="maximumSize">
+          <size>
+           <width>259</width>
+           <height>22</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>boat_name</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="reservation_date_lbl">
+         <property name="maximumSize">
+          <size>
+           <width>259</width>
+           <height>23</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>TextLabel</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="status_lbl">
+         <property name="maximumSize">
+          <size>
+           <width>259</width>
+           <height>22</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>TextLabel</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_boat_details">
+       <property name="minimumSize">
+        <size>
+         <width>71</width>
+         <height>51</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>71</width>
+         <height>51</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>5</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>Szczegóły</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

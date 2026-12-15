@@ -1,0 +1,33 @@
+
+
+CREATE TABLE Uzytkownicy (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    Rola TEXT NOT NULL,
+    Email TEXT UNIQUE NOT NULL, 
+    Zhaszowane_haslo TEXT NOT NULL,
+    Data_rejestracji TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
+
+CREATE TABLE Lodz (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    ID_wlasciciela INTEGER NOT NULL,
+    Nazwa TEXT NOT NULL,
+    Typ TEXT NOT NULL,
+    Cena_za_dzien REAL NOT NULL,
+    Patent INTEGER NOT NULL DEFAULT True,
+    Opis TEXT NOT NULL,
+    FOREIGN KEY (ID_wlasciciela) REFERENCES Uzytkownicy(ID)
+);
+
+CREATE TABLE Rezerwacje (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    ID_lodzi INTEGER NOT NULL,
+    ID_klienta INTEGER NOT NULL,
+    Data_od TEXT NOT NULL,
+    Data_do TEXT NOT NULL,
+    Status INTEGER DEFAULT 0,
+    FOREIGN KEY (ID_lodzi) REFERENCES Lodz(ID),
+    FOREIGN KEY (ID_klienta) REFERENCES Uzytkownicy(ID),
+    CHECK (Data_do >= Data_od)
+);
